@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 100 12% 97%;
+  --foreground: 160 28% 12%;
+  --card: 0 0% 100%;
+  --primary: 164 56% 25%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 120 10% 93%;
+  --muted: 120 10% 94%;
+  --muted-foreground: 160 8% 38%;
+  --destructive: 0 62% 42%;
+  --border: 130 10% 86%;
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground font-sans antialiased; }
+  h1, h2, h3 { @apply font-serif tracking-tight; }
+  :focus-visible { @apply outline-none ring-2 ring-primary ring-offset-2 ring-offset-background; }
+}
